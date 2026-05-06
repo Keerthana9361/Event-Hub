@@ -1,0 +1,142 @@
+* { font-family: 'DM Sans', sans-serif; }
+.mono { font-family: 'Space Mono', monospace; }
+.fade-in { animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.ticket-card { background: linear-gradient(135deg, #1e293b 0%, #334155 100%); }
+.glow { box-shadow: 0 0 20px rgba(99, 102, 241, 0.3); }
+body { 
+  box-sizing: border-box; 
+}
+
+/* Login Pages ONLY - Pleasant Gradients */
+#role-selection {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%) !important;
+}
+
+#role-selection .bg-white {
+  background: rgba(255,255,255, 0.95) !important;
+  backdrop-filter: blur(20px) !important;
+}
+
+#student-login-screen {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 50%, #ffecd2 100%) !important;
+}
+
+#admin-login-screen {
+  background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 50%, #a1c4fd 100%) !important;
+}
+
+#student-login-screen .bg-white,
+#admin-login-screen .bg-white {
+  background: rgba(255,255,255, 0.95) !important;
+  backdrop-filter: blur(20px) !important;
+}
+
+/* Main panels remain clean white/default */
+#student-panel, #admin-panel {
+  background: white !important;
+}
+
+/* Enhanced Register Button Visibility & Style - FIXED */
+.event-card .event-register-btn,
+.event-register-btn {
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 20 !important;
+  min-height: 44px !important;
+  padding: 12px 24px !important;
+  font-weight: 600 !important;
+  font-size: 15px !important;
+  line-height: 1.4 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+  color: white !important;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2) !important;
+  border: 2px solid #3b82f6 !important;
+  box-shadow: 
+    0 6px 20px rgba(37, 99, 235, 0.4), 
+    0 2px 6px rgba(0,0,0,0.15),
+    inset 0 1px 0 rgba(255,255,255,0.2) !important;
+  border-radius: 12px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.event-register-btn:hover:not(.opacity-50):not([data-full=true]) {
+  transform: translateY(-3px) scale(1.02) !important;
+  box-shadow: 
+    0 12px 30px rgba(37, 99, 235, 0.6), 
+    0 6px 12px rgba(0,0,0,0.2) !important;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+}
+
+.event-register-btn:opacity-50,
+.event-register-btn[data-full=true] {
+  background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%) !important;
+  border-color: #9ca3af !important;
+  box-shadow: 0 4px 12px rgba(107, 114, 128, 0.3) !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+
+#events-grid [onclick*="openRegistration"],
+#events-grid button[class*="bg-blue"],
+#events-grid .event-register-btn,
+#events-grid button {
+  background: #2563eb !important;
+  color: white !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 40 !important;
+  min-height: 44px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(37,99,235,0.4) !important;
+  font-weight: 600 !important;
+}
+
+#events-grid .bg-white {
+  overflow: visible !important;
+  position: relative !important;
+}
+
+/* Admin Nav Panel Buttons */
+#btn-student.active,
+#btn-admin.active,
+button[onclick="switchPanel('student')"],
+button[onclick="switchPanel('admin')"] {
+  background-color: #2563eb !important;
+  color: white !important;
+}
+
+/* Registration Form Button - #btn-register */
+#btn-register,
+#reg-form button[type="submit"] {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+  color: white !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 20 !important;
+  min-height: 48px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4) !important;
+  border-radius: 12px !important;
+  border: none !important;
+}
+
+#btn-register:hover:not(:disabled) {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5) !important;
+}
+
+
+@media (max-width: 768px) {
+  .event-register-btn {
+    width: 100% !important;
+    margin-top: 16px !important;
+    padding: 14px 20px !important;
+    font-size: 16px !important;
+  }
+}
+
